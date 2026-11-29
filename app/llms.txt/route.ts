@@ -34,7 +34,7 @@ ${writing}
 - [Projects](/ai/projects): Projects in the machine view.
 - [Experience](/ai/experience): Experience in the machine view.
 - [Writing](/ai/writing): Writing and archive in the machine view.
-- [Resume](https://drive.google.com/file/d/1ZFW5fRLvqyCL8EXznTIbUMOWPd9z4VF1/view?usp=sharing)
+- [Resume](https://drive.google.com/file/d/1FLe-7QUqebIFsvNaNxyJXNX0cRWHBtMr/view?usp=sharing)
 
 ## Profiles
 

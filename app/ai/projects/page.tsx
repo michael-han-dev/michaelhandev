@@ -69,7 +69,7 @@ export default function AiProjectsPage() {
           <motion.div ref={contentRef} className="space-y-1" variants={staggerContainer}>
             <MdLine># Michael Han - Projects</MdLine>
             <MdLine>&nbsp;</MdLine>
-            <MdLine><MdLink text="Home" url="/llms.txt" /> | <MdLink text="Experience" url="/ai/experience" /> | <MdLink text="Writing" url="/ai/writing" /> | <MdLink text="Resume" url="https://drive.google.com/file/d/1ZFW5fRLvqyCL8EXznTIbUMOWPd9z4VF1/view?usp=sharing" /></MdLine>
+            <MdLine><MdLink text="Home" url="/llms.txt" /> | <MdLink text="Experience" url="/ai/experience" /> | <MdLink text="Writing" url="/ai/writing" /> | <MdLink text="Resume" url="https://drive.google.com/file/d/1FLe-7QUqebIFsvNaNxyJXNX0cRWHBtMr/view?usp=sharing" /></MdLine>
             <MdLine>&nbsp;</MdLine>
             <MdLine>&nbsp;</MdLine>
 
@@ -93,7 +93,7 @@ export default function AiProjectsPage() {
             ))}
 
             <MdLine>&nbsp;</MdLine>
-            <MdLine><MdLink text="Home" url="/llms.txt" /> | <MdLink text="Experience" url="/ai/experience" /> | <MdLink text="Writing" url="/ai/writing" /> | <MdLink text="Resume" url="https://drive.google.com/file/d/1ZFW5fRLvqyCL8EXznTIbUMOWPd9z4VF1/view?usp=sharing" /></MdLine>
+            <MdLine><MdLink text="Home" url="/llms.txt" /> | <MdLink text="Experience" url="/ai/experience" /> | <MdLink text="Writing" url="/ai/writing" /> | <MdLink text="Resume" url="https://drive.google.com/file/d/1FLe-7QUqebIFsvNaNxyJXNX0cRWHBtMr/view?usp=sharing" /></MdLine>
             <MdLine>&nbsp;</MdLine>
             <MdLine><MdLink text="Source" url="https://github.com/michael-han-dev/michaelhandev" /></MdLine>
           </motion.div>

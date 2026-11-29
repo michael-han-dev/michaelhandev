@@ -39,7 +39,7 @@ export default function Masthead() {
           );
         })}
         <a
-          href="https://drive.google.com/file/d/1ZFW5fRLvqyCL8EXznTIbUMOWPd9z4VF1/view?usp=sharing"
+          href="https://drive.google.com/file/d/1FLe-7QUqebIFsvNaNxyJXNX0cRWHBtMr/view?usp=sharing"
           target="_blank"
           rel="noopener noreferrer"
           className="text-[var(--ink-3)] transition-colors duration-150 hover:text-[var(--ink-2)]"
